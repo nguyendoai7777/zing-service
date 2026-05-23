@@ -3,8 +3,8 @@
 	"compilerOptions": {
 		"lib": ["es2024"],
 		"target": "ES2022",
-		"module": "node20",
-		"moduleResolution": "NodeNext",
+		"module": "ESNext",
+		"moduleResolution": "bundler",
 		"rootDir": "./src",
 		"outDir": "./dist",
 		"forceConsistentCasingInFileNames": true,
@@ -13,7 +13,7 @@
 		"strict": true,
 		"skipLibCheck": true,
 		"sourceMap": false,
-    "noUnusedLocals": false
+    "noUnusedLocals": true
 	},
 	"include": ["src/**/*"]
 }
