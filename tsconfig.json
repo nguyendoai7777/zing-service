@@ -1,0 +1,19 @@
+{
+	"$schema": "https://json.schemastore.org/tsconfig",
+	"compilerOptions": {
+		"lib": ["es2024"],
+		"target": "ES2022",
+		"module": "node20",
+		"moduleResolution": "NodeNext",
+		"rootDir": "./src",
+		"outDir": "./dist",
+		"forceConsistentCasingInFileNames": true,
+		"noUncheckedIndexedAccess": true,
+		"esModuleInterop": true,
+		"strict": true,
+		"skipLibCheck": true,
+		"sourceMap": false,
+    "noUnusedLocals": false
+	},
+	"include": ["src/**/*"]
+}
