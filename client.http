@@ -1,0 +1,7 @@
+GET http://localhost:3000/api/albums?type=VPop
+
+### Songs by artist_id
+GET http://localhost:3000/api/long-nhat/songs
+
+### Songs by artist_id with search query
+GET http://localhost:3000/api/long-nhat/songs?q=Night
